@@ -6,6 +6,8 @@ Wikiを有効にするために先にPublicにする必要があったため、�
 On Demand Dashboardは、AWS Cloud Watch DashboardをS3に保存し、必要な時だけ有効にするためのCDKスタックです。
 Dashboardの無効化、有効化は手動で行うことも、設定に基づき一定期間で自動的に無効化することもできます。
 
+<img width="825" alt="on-demand-dashboard" src="https://user-images.githubusercontent.com/1073604/204016701-117cde7f-51f1-4c89-b552-324b42c27ecf.png">
+
 ## States
 
 | State        | hasDashboard | hasArchive |  
