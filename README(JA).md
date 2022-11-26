@@ -2,22 +2,23 @@
 On Demand Dashboardは、AWS Cloud Watch DashboardをS3に保存し、必要な時だけ有効にするためのCDKスタックです。
 Dashboardの無効化、有効化は手動で行うことも、設定に基づき一定期間で自動的に無効化することもできます。
 
-
 # Demo Rule
-    Demo: [
+
+「OnDemandDashboardAdmin」「Dummy1」を手動で管理可能に設定し、最後にActivateしてから３分経過したらDeactivateする
+
+
+    Demo1: [
         {
-            ruleName: "Protect ODD",
-            catchOnDemandDashboard: true,
-            archive: "Disabled",
-        },
-        {
-            ruleName: "Demo",
-            catchDashboardByName: ["OnDemandDashboardDebug"],
+            ruleName: "Manual",
             archive: "Manual",
+            matchByName: [
+                "OnDemandDashboardAdmin",
+                "Dummy1",
+            ],
             allowActivate: true,
             allowDeactivate: true,
             allowDelete: true,
-            ttl: Duration.days(3).toMilliseconds()
+            ttl: Duration.minutes(3).toMilliseconds()
         },
     ],
 
