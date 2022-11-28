@@ -4,15 +4,6 @@ Dashboardの無効化、有効化は手動で行うことも、設定に基づ�
 
 ![state](https://user-images.githubusercontent.com/1073604/204402845-7d8ae336-2f7e-4d1b-8f1f-621e1ba93e66.png)
 
-## States
-
-| State        | hasDashboard | hasArchive |  
-|--------------|--------------|------------|
-| Disabled     | True         | False      |
-| Active       | True         | True       |
-| Inactive     | False        | True       |
-| Deleted(N/A) | N/A          | N/A        |
-
 # 構成
 
 ![buildingblocks drawio](https://user-images.githubusercontent.com/1073604/204170269-c4464027-cba2-4b25-b20f-6caec1518762.png)
