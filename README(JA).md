@@ -13,15 +13,6 @@ Dashboardの無効化、有効化は手動で行うことも、設定に基づ�
 | Inactive     | False        | True       |
 | Deleted(N/A) | N/A          | N/A        |
 
-## Actions
-| Action     | From State | To State     | Note        |
-|------------|------------|--------------|-------------|
-| Enable     | Disabled   | Active       |             |
-| Disable    | Active     | Disabled     |             |
-| Deactivate | Active     | Inactive     |             |
-| Activate   | Inactive   | Active       |             |
-| Delete     | Inactive   | Deleted(N/A) | Destructive |
-
 # 構成
 
 ![buildingblocks drawio](https://user-images.githubusercontent.com/1073604/204170269-c4464027-cba2-4b25-b20f-6caec1518762.png)
