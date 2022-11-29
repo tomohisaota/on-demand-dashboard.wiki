@@ -29,4 +29,4 @@ Dashboardの無効化、有効化は手動で行うことも、設定に基づ�
     ],
 
 
-<img width="825" alt="on-demand-dashboard" src="https://user-images.githubusercontent.com/1073604/204016701-117cde7f-51f1-4c89-b552-324b42c27ecf.png">
+![buildingblocks drawio](https://user-images.githubusercontent.com/1073604/204416463-5a64bc31-362c-437b-9e86-f20e964694c2.png)
