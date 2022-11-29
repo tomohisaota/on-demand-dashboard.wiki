@@ -1,1 +1,2 @@
+* [[README(EN)|README(EN)]]
 * [[README(JA)|README(JA)]]
