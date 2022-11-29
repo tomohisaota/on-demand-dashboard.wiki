@@ -29,4 +29,3 @@ Dashboardの無効化、有効化は手動で行うことも、設定に基づ�
     ],
 
 
-![buildingblocks drawio](https://user-images.githubusercontent.com/1073604/204416463-5a64bc31-362c-437b-9e86-f20e964694c2.png)
